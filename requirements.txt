@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+redis
+celery
+ultralytics
+opencv-python-headless
+shapely
+numpy
+pandas
+pydantic
+pydantic-settings
+python-multipart

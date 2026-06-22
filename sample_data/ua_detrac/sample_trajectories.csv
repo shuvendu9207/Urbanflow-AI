@@ -1,0 +1,4 @@
+frame,vehicle_id,x_min,y_min,width,height
+1,V100,100,150,50,40
+2,V100,105,152,50,40
+3,V100,110,154,50,40
