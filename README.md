@@ -21,10 +21,10 @@ UrbanFlow AI is a unified urban mobility intelligence platform that transforms e
 All services are fully containerized and managed using Docker Compose.
 
 ### Docker Compose Service Terminal
-![Docker Compose Terminal](screenshots/3.png)
+![Docker Compose Terminal](screenshots/docker_compose_up.png)
 
 ### Docker Desktop Containers Status
-![Docker Desktop Status](screenshots/2.png)
+![Docker Desktop Status](screenshots/docker_desktop_containers.png)
 
 ## Installation and Execution
 
@@ -45,13 +45,13 @@ All services are fully containerized and managed using Docker Compose.
 ## Platform Previews
 
 ### 1. Command Center Dashboard
-![Command Center](screenshots/4.png)
+![Command Center](screenshots/dashboard_command_center.png)
 
 ### 2. Parking Intelligence Map
-![Parking Intelligence](screenshots/5.png)
+![Parking Intelligence](screenshots/dashboard_parking_intel.png)
 
 ### 3. Security and Violations Log
-![Violations Log](screenshots/6.png)
+![Violations Log](screenshots/dashboard_violations_log.png)
 
 ## Pipeline and Integration Testing
 To test the core computer vision detection and trajectory scoring modules directly on a sample stream from the CLI:
@@ -63,7 +63,7 @@ To test the core computer vision detection and trajectory scoring modules direct
    ```
 
 ### CLI Integration Test Output
-![Integration Test CLI](screenshots/1.png)
+![Integration Test CLI](screenshots/pipeline_test_cli.png)
 
 ## Future Scope
 - Integration with live city RTSP feeds.
